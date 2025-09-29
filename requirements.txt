@@ -1,5 +1,4 @@
-# prompt: make full req text file with minor details 
-
+flask
 streamlit
 pandas
 numpy
